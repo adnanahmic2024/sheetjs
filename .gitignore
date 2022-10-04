@@ -36,3 +36,4 @@ tmp
 *.sheetjs
 *.exe
 *.img
+config.bat
